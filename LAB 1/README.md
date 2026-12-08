@@ -1,8 +1,8 @@
 # LAB 1: BẮT GÓI TIN TELNET VÀ SSH
 
 ### 1. Thông tin sinh viên
-- **Họ và tên:** Nguyễn Phước Thịnh
-- **MSSV:** 1150070040
+- **Họ và tên:** HUỳnh Vũ Đăng Khoa
+- **MSSV:** 1150070020
 - **Lớp:** 11_TMĐT
 - **Link Video YouTube:** https://www.youtube.com/watch?v=RpG_ujTLglE
 
